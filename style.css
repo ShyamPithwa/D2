@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+  max-width: 550px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  background: #eeeeee;
+  margin: 6px 0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.delete {
+  float: right;
+  cursor: pointer;
+  background: #d9534f;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+#message {
+  font-weight: bold;
+}
